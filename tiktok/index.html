@@ -1,0 +1,8 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Publicador Dateando: conexión con TikTok</title>
+<style>body{font:18px/1.6 system-ui,sans-serif;max-width:680px;margin:48px auto;padding:0 20px;color:#1c1e21;background:#fff}h1{line-height:1.25}code{background:#eee;padding:4px 8px;border-radius:6px;word-break:break-all}</style></head>
+<body><main><h1>Conexión con TikTok</h1>
+<p id="m">Copia esta dirección completa de la barra del navegador y pégala en el publicador.</p>
+<script>const p=new URLSearchParams(location.search);document.getElementById('m').textContent=p.get('code')?'Listo. Copia la dirección completa de la barra del navegador y pégala en el publicador.':(p.get('error')?'TikTok no dio permiso: '+p.get('error'):'Esta página recibe la respuesta de TikTok.');</script>
+</main></body></html>
